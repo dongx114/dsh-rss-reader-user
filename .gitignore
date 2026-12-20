@@ -1,0 +1,10 @@
+node_modules/
+*.tgz
+*.log
+.env
+.env.*
+.DS_Store
+.dsh/
+feeds.json
+english-papers-v1/
+calligraphy-v1.json

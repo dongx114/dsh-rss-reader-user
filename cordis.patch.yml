@@ -1,0 +1,6 @@
+- insert:
+    - id: rss-reader-user
+      name: 'dsh-rss-reader-user'
+      config:
+        refreshMinutes: 30
+        refreshOnStart: true
